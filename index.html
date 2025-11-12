@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script defer src="java.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Special Message</title>
+</head>
+<body>
+    <div class="container">
+        <div class="design-bar" id="designBar"></div>
+        <div class="login-section" id="loginSection">
+            <div class="profile-section"><img class="profile-picture" src="Images/loginpic2.jpg" alt="login-picture"></div>
+            <div class="numpad-section"><h1 class="login-title">Enter Your Code</h1>
+                <p class="login-subtitle">Please enter the special number</p>
+                
+                <div class="password-display" id="passwordDisplay"></div>
+                
+                <div class="numpad">
+                    <button class="num-btn" data-num="1">1</button>
+                    <button class="num-btn" data-num="2">2</button>
+                    <button class="num-btn" data-num="3">3</button>
+                    <button class="num-btn" data-num="4">4</button>
+                    <button class="num-btn" data-num="5">5</button>
+                    <button class="num-btn" data-num="6">6</button>
+                    <button class="num-btn" data-num="7">7</button>
+                    <button class="num-btn" data-num="8">8</button>
+                    <button class="num-btn" data-num="9">9</button>
+                    <button class="num-btn zero" data-num="0">0</button>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="clear-btn" id="clearBtn">Clear</button>
+                    <button class="submit-btn" id="submitBtn">Submit</button>
+                </div>
+                
+                <div class="error-message" id="errorMessage"></div></div>
+        </div>
+
+        <div class="main-content-hb" id="hbGreetings">
+            <p class="hb-greetings">Happy Birthday!</p>
+        </div>
+
+        <div class="main-content" id="mainContent">
+            <img src="Images/main-content-pic2.png" alt="main-content-picture" class="main-content-picture">
+
+            <div class="menu-buttons">
+                <button class="menu-btn" data-section="profile">
+                    <span>Wishes</span>
+                    <span>▼</span>
+                </button>
+                <button class="menu-btn" data-section="birthday">
+                    <span>Pics</span>
+                    <span>▼</span>
+                </button>
+                <button class="menu-btn" data-section="letter">
+                    <span>Read Me</span>
+                    <span>▼</span>
+                </button>
+            </div>
+
+            <div class="content-area-wishes" id="profileContent">
+                
+            </div>
+
+            <div class="content-area" id="birthdayContent">
+                <div class="content-box">
+                    <div class="birthday-preview">
+                        <div class="design-bar-pics"></div>
+                        <img class="preview-image2" src="Images/preview-pic.png" alt="picsReview" id="previewImage">
+                        <button class="collect-btn" id="collectBtn">Collect</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-area" id="letterContent">
+                <div class="content-box">
+                    <div class="letter-content">
+                        <div class="letter-preview">💌</div>
+                        <button class="read-btn" id="readBtn">Read My Letter</button>
+                        <div class="letter-text" id="letterText">
+                            <p>Happy birthday. 🎂</p>
+
+                            <p>I hope you’re doing okay — truly okay. You’ve always been someone I cared about deeply, and even if things didn’t end the way I hoped, I still wish you all the love and peace in the world.</p>
+
+                            <p>May the universe lead you toward gentler days, better people, and moments that remind you that you are loved.</p>
+
+                            <p>I know life hasn’t been easy, but I hope this year brings you healing, clarity, and the STRENGTH to keep becoming the best version of yourself.</p>
+
+                            <p>You’ll always have a soft spot in my heart, not because of how things ended, but because of how real it once felt.</p>
+                            
+                            <p class="signature">Happy 19th birthday Ritzelly!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
